@@ -1,4 +1,4 @@
-package poo.classes;
+package POO.Classes;
 
 public class Main {
     public static void main(String[] args) {

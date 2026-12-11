@@ -1,6 +1,6 @@
-package MetodosEspeciais;
+package POO.MetodosEspeciais;
 
-public class Main {
+public class                                                                                                                                                                                                                                                                    Main {
     public static void main(String[] args) {
         Caneta c1 = new Caneta("Bic Cristal", 0.5f);
 

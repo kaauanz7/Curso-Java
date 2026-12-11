@@ -1,4 +1,4 @@
-package poo.classes;
+package POO.Classes;
 
 public class Caneta {
     String modelo;

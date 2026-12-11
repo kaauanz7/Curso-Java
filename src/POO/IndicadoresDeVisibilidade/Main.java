@@ -1,4 +1,4 @@
-package IndicadoresDeVisibilidade;
+package POO.IndicadoresDeVisibilidade;
 
 public class Main{
    public static void main(String[] args) {

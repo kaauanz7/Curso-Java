@@ -1,4 +1,4 @@
-package MetodosEspeciais;
+package POO.MetodosEspeciais;
 
 public class Caneta {
 
