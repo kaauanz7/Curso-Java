@@ -1,4 +1,4 @@
-package poo.classes;
+package IndicadoresDeVisibilidade;
 
 public class Lapis {
     public String modelo;

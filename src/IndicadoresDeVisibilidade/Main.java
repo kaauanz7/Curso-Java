@@ -1,6 +1,6 @@
-package poo.classes;
+package IndicadoresDeVisibilidade;
 
-public class Visibilidade {
+public class Main{
    public static void main(String[] args) {
 
        Lapis l1 = new Lapis();

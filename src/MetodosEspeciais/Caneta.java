@@ -16,16 +16,16 @@ public class Caneta {
         return this.modelo;
     }
 
-    public String setModelo(String modelo) {
-        return this.modelo = modelo;
+    public void setModelo(String modelo) {
+        this.modelo = modelo;
     }
 
     public float getPonta() {
         return this.ponta;
     }
 
-    public float setPonta(float ponta) {
-        return this.ponta = ponta;
+    public void setPonta(float ponta) {
+         this.ponta = ponta;
     }
 
     void status() {
