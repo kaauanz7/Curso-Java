@@ -94,5 +94,16 @@ public class ContaBanco {
         }
         return this.saldoConta;
     }
+
+    public void pagarMensalidade() {
+        if (statusConta == false) {
+            System.out.println("Sua conta está fechada!!");
+        } else if (saldoConta < 12) {
+            System.out.println("Você precisa de no minímo 12 reais na conta!");
+        }
+        else {
+            saldoConta -= 12;
+        }
+    }
 }
 
