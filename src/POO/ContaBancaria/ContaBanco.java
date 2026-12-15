@@ -13,7 +13,7 @@ public class ContaBanco {
     private boolean statusConta;
     private static int contador = 0;
 
-    public ContaBanco (){
+    public ContaBanco() {
         this.statusConta = false;
         this.saldoConta = 0;
     }
@@ -61,14 +61,38 @@ public class ContaBanco {
         }
     }
 
-        public void fecharConta() {
-            if (saldoConta != 0) {
-                System.out.println("ERRO! Seu saldo deve ser 0,00 Reais!");
-            } else if (statusConta == false) {
-                System.out.println("Sua conta já esta fechada!!");
-            } else {
-                statusConta = false;
-            }
+    public void fecharConta() {
+        if (saldoConta != 0) {
+            System.out.println("ERRO! Seu saldo deve ser 0,00 Reais!");
+        } else if (statusConta == false) {
+            System.out.println("Sua conta já está fechada!!");
+        } else {
+            statusConta = false;
         }
+    }
+
+    public double depositar(double deposito) {
+        if (deposito == 0 || deposito < 0) {
+            System.out.println("ERRO! Esse valor não pode ser depositado!");
+        }else if (statusConta == false) {
+            System.out.println("Sua conta está fechada!!");
+        }
+        else {
+            saldoConta += deposito;
+        }
+        return this.saldoConta;
+    }
+
+    public double sacar (double saque) {
+        if (saque <= 0 || saque > saldoConta) {
+            System.out.println("ERRO AO SACAR !!");
+        } else if (statusConta == false) {
+            System.out.println("Sua conta está fechada!!");
+        }
+        else {
+            saldoConta -= saque;
+        }
+        return this.saldoConta;
+    }
 }
 

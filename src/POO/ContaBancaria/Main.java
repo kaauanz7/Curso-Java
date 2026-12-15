@@ -6,5 +6,7 @@ public class Main {
 
         conta1.abrirConta();
         conta1.status();
+        conta1.fecharConta();
+        conta1.status();
     }
 }
