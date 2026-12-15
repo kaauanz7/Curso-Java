@@ -62,17 +62,18 @@ public class ContaBanco {
     }
 
     public void fecharConta() {
-        if (saldoConta != 0) {
-            System.out.println("ERRO! Seu saldo deve ser 0,00 Reais!");
-        } else if (statusConta == false) {
+       if (statusConta == false) {
             System.out.println("Sua conta já está fechada!!");
-        } else {
+        } else if (saldoConta != 0) {
+            System.out.println("ERRO! Seu saldo deve ser 0,00 Reais!");
+        }
+        else {
             statusConta = false;
         }
     }
 
     public double depositar(double deposito) {
-        if (deposito == 0 || deposito < 0) {
+        if (deposito <= 0) {
             System.out.println("ERRO! Esse valor não pode ser depositado!");
         }else if (statusConta == false) {
             System.out.println("Sua conta está fechada!!");

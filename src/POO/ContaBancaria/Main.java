@@ -7,7 +7,7 @@ public class Main {
         ContaBanco conta1 = new ContaBanco();
         conta1.abrirConta();
         conta1.status();
-        conta1.sacar(50);
+        conta1.sacar(conta1.getSaldoConta());
         conta1.fecharConta();
         conta1.status();
 
