@@ -1,31 +1,34 @@
 package POO.ContaBancaria;
 
-import java.sql.SQLOutput;
 import java.util.Scanner;
 
 public class ContaBanco {
 
     Scanner teclado = new Scanner(System.in);
-    String CC;
-    String CP;
 
     public int numConta;
     protected String tipoConta;
     private String donoConta;
-    private int saldoConta;
+    private double saldoConta;
     private boolean statusConta;
     private static int contador = 0;
 
-    public void ContaBanco (boolean statusConta, float saldoConta){
+    public ContaBanco (){
         this.statusConta = false;
         this.saldoConta = 0;
     }
 
-    public void abrirConta() {
-        contador++;
-        this.numConta = contador;
+    public void status() {
+        System.out.println("===== STATUS DA CONTA =====");
+        System.out.println("Número: " + numConta);
+        System.out.println("Titular: " + donoConta);
+        System.out.println("Tipo: " + tipoConta);
+        System.out.println("Saldo: R$ " + saldoConta);
+        System.out.println("Conta ativa: " + statusConta);
+        System.out.println("===========================");
+    }
 
-        this.statusConta = true;
+    public void abrirConta() {
 
         System.out.println("Nome do titular da conta: ");
         String donodaConta = teclado.nextLine();
@@ -36,11 +39,36 @@ public class ContaBanco {
 
         String tipodeConta = teclado.next();
         if (tipodeConta.equals("CC")) {
-            this.tipoConta = CC;
+            this.tipoConta = "CC";
             this.saldoConta = 50;
-        } if (tipodeConta.equals("CP")) {
-            this.tipoConta = CP;
+
+            contador++;
+            this.numConta = contador;
+
+            this.statusConta = true;
+
+        } else if (tipodeConta.equals("CP")) {
+            this.tipoConta = "CP";
             this.saldoConta = 150;
+
+            contador++;
+            this.numConta = contador;
+
+            this.statusConta = true;
+
+        } else {
+            System.out.println("ERRO! Tente Novamente!");
         }
     }
+
+        public void fecharConta() {
+            if (saldoConta != 0) {
+                System.out.println("ERRO! Seu saldo deve ser 0,00 Reais!");
+            } else if (statusConta == false) {
+                System.out.println("Sua conta já esta fechada!!");
+            } else {
+                statusConta = false;
+            }
+        }
 }
+
