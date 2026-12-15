@@ -84,10 +84,10 @@ public class ContaBanco {
     }
 
     public double sacar (double saque) {
-        if (saque <= 0 || saque > saldoConta) {
-            System.out.println("ERRO AO SACAR !!");
-        } else if (statusConta == false) {
+        if (statusConta == false) {
             System.out.println("Sua conta está fechada!!");
+        }else if (saque <= 0 || saque > saldoConta) {
+            System.out.println("ERRO AO SACAR !!");
         }
         else {
             saldoConta -= saque;
@@ -104,6 +104,46 @@ public class ContaBanco {
         else {
             saldoConta -= 12;
         }
+    }
+
+    public int getNumConta() {
+        return this.numConta;
+    }
+
+    public void setNumConta(int numeroConta) {
+        this.numConta = numeroConta;
+    }
+
+    public String getTipoConta() {
+        return this.tipoConta;
+    }
+
+    public void setTipoConta(String tipodaConta) {
+        this.tipoConta = tipodaConta;
+    }
+
+    public String getDonoConta() {
+        return this.donoConta;
+    }
+
+    public void setDonoConta(String donodaConta) {
+        this.donoConta = donodaConta;
+    }
+
+    public double getSaldoConta() {
+        return this.saldoConta;
+    }
+
+    public void setSaldoConta(double saldodaConta) {
+        this.saldoConta = saldodaConta;
+    }
+
+    public boolean getStatusConta() {
+        return this.statusConta;
+    }
+
+    public void setStatusConta(boolean statusdaConta) {
+        this.statusConta = statusdaConta;
     }
 }
 
